@@ -1,3 +1,12 @@
-data/raw_json/
-.ipynb_checkpoints/
+# never upload your TMDB token
+*.txt
+!requirements.txt
 .env
+# caches and big temporary files
+data/raw_json/
+data/raw_responses.jsonl
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+Thumbs.db

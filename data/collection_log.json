@@ -1,6 +1,11 @@
 {
-  "collection_started": "2026-11-18T01:14:16",
-  "collection_finished": "2026-11-18T01:14:45",
+  "team_roll_numbers": [
+    "25L-3001",
+    "25L-0004"
+  ],
+  "source_url": "https://api.themoviedb.org/3/discover/movie  and  https://api.themoviedb.org/3/movie/{id}?append_to_response=credits",
+  "collection_started": "2026-11-21T18:51:04",
+  "collection_finished": "2026-11-21T18:51:25",
   "api": "TMDB v3",
   "base_url": "https://api.themoviedb.org/3",
   "endpoints": [
@@ -88,13 +93,20 @@
       "year": 2026,
       "api_total_results": 20001,
       "api_total_pages": 1001,
-      "pages_fetched": 6,
+      "pages_fetched": 5,
       "ids_collected": 100
     }
   ],
   "total_unique_ids": 1100,
+  "total_http_requests": 56,
+  "discover_pages_fetched": 55,
+  "rows_collected": 1100,
+  "collected_at_column": "added to every row while collecting",
+  "collected_at_first": "2026-11-21T18:11:37",
+  "collected_at_last": "2026-11-21T18:15:29",
+  "raw_csv_sha256": "2f721e7080dea9af0d80caf7b75589108355a1dafbe2d1c601a47eb4e2eff8df",
   "details_failed": [],
-  "movie_ids_sha256": "1c7eb457a5cb9cc2e3855a8ed1085bd839ef6f762a09db11c494ee800531518d",
+  "movie_ids_sha256": "79dfa0cf97fabb4ff66c1ef262d7763aef5bbe8c37a1dd9ba37ffd1308e1a3d0",
   "python_requests_version": "2.34.2",
-  "pandas_version": "3.0.3"
+  "pandas_version": "3.1.1"
 }
